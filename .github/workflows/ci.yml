@@ -120,7 +120,7 @@ jobs:
           pnpm exec turbo run build:android --cache-dir="${{ env.TURBO_CACHE_DIR }}"
 
   build-ios:
-    runs-on: macos-latest
+    runs-on: macarm-macos-26-parity
 
     env:
       XCODE_VERSION: 26
@@ -202,7 +202,7 @@ jobs:
           ./gradlew :react-native-video-processing:testDebugUnitTest --no-daemon --console=plain
 
   test-ios-native:
-    runs-on: macos-latest
+    runs-on: macarm-macos-26-parity
 
     env:
       RCT_USE_RN_DEP: 1
